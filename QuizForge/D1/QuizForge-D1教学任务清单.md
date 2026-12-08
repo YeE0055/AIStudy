@@ -33,11 +33,11 @@
 任务清单：
 - [Y] 创建项目目录 + 初始化 git（第一次 commit 就叫 `init`）
 - [Y] 创建虚拟环境并激活（这是第二次做，要求不翻笔记）
-- [ ] 想清楚要装哪些包：Web 框架、ASGI 服务器、文件上传依赖（D2 要用，今天先装上）
-- [ ] 写一个最简应用：只有一个 `GET /` 返回一句话
-- [ ] 启动服务，浏览器打开交互文档页面，Try it out 一次
-- [ ] 写 `.gitignore`（至少包含：虚拟环境目录、`__pycache__`、`.env`、`data/`）
-- [ ] 第二次 commit：`chore: minimal app bootstrapped`
+- [Y] 想清楚要装哪些包：Web 框架、ASGI 服务器、文件上传依赖（D2 要用，今天先装上）
+- [Y] 写一个最简应用：只有一个 `GET /` 返回一句话
+- [Y] 启动服务，浏览器打开交互文档页面，Try it out 一次
+- [Y] 写 `.gitignore`（至少包含：虚拟环境目录、`__pycache__`、`.env`、`data/`）
+- [Y] 第二次 commit：`chore: minimal app bootstrapped`
 
 **思考题（写在总结里）**：为什么 `.env` 和 `data/` 必须进 `.gitignore`？如果误把 API Key 提交到 GitHub 公开仓库，正确的补救步骤是什么？
 
